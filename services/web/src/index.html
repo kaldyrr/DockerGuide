@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Docker Guide</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">multi-module docker demo</p>
+        <h1>Docker Guide</h1>
+        <p class="lead">
+          Минимальный проект из разных модулей: веб-интерфейс, API, worker и база данных.
+        </p>
+      </section>
+
+      <section class="panel" aria-label="Задачи">
+        <div class="panel-header">
+          <h2>Задачи</h2>
+          <span data-status>Загрузка</span>
+        </div>
+
+        <form class="task-form" data-task-form>
+          <input data-task-title type="text" maxlength="120" placeholder="Новая задача" />
+          <button type="submit">Добавить</button>
+        </form>
+
+        <ul class="task-list" data-task-list></ul>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
